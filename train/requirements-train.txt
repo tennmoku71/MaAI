@@ -1,11 +1,11 @@
 # This requirement file is intended for utilizing a GPU for VAP processing. Please install the GPU version of PyTorch.
-# The following assumes that you have CUDA 11.8.
+# Use a CUDA build that matches the local GPU. torch 2.13.0 or later is required.
 # For more information, visit: https://pytorch.org/get-started/locally/
 
 # For VAP main
-torch==2.3.0
+torch>=2.13.0
 numpy==1.23.5
 einops==0.7.0
-torchaudio==2.3.0
+torchaudio>=2.11.0
 pytorch-lightning
 soundfile
